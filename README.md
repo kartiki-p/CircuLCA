@@ -1,2 +1,16 @@
 # CircuLCA
-CircuLCA is a web-based application designed to simplify circuit analysis and calculations by providing an intuitive interface for performing electrical circuit computations and visualizing results.
+AI-Driven Life Cycle Assessment platform for analyzing environmental impact across product life cycles using AI.
+Provides interactive dashboards and scenario analysis for better sustainability decisions.
+
+Live Demo: https://lca-mining.streamlit.app/
+
+How to Run : 
+1. Install dependencies: pip install -r requirements.txt
+2. Run the app: streamlit run LCA7.py
+
+Key Features:
+AI-powered environmental impact estimation across product life cycles.
+Interactive dashboard showing emissions, energy use, and resource consumption.
+Scenario analysis to compare materials, processes, and strategies.
+Predictive insights to forecast potential environmental impacts.
+User-friendly Streamlit interface for easy navigation and analysis.
